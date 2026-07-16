@@ -1,0 +1,6 @@
+{
+  "name": "Sehr Live",
+  "description": "Premium Sunrise-Themed Landing Page for Sehr Live - Connect, Stream, Earn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
